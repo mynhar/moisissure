@@ -1,0 +1,8 @@
+# Vercel solo publica el prototipo. Todo lo demás (requerimiento/, CLAUDE.md,
+# README.md, .claude/ y este archivo) queda fuera del sitio.
+# Una carpeta nueva del prototipo debe añadirse aquí con «!».
+/*
+!index.html
+!css
+!js
+!img
