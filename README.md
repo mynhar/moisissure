@@ -12,10 +12,10 @@ primeras posiciones del código postal (FSA).
 ## Cómo abrirlo
 
 - Doble clic en `index.html`: funciona directamente desde el disco (`file://`).
-- O, con un servidor local:
+- O, con un servidor local, desde la raíz del repositorio:
 
   ```bash
-  python3 -m http.server 8765 --directory prototipo
+  python3 -m http.server 8765
   ```
 
   y abrir `http://localhost:8765`.
