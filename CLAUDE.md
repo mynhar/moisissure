@@ -30,6 +30,8 @@ const f=Object.keys(I18N.fr);for(const l of["en","es"]){const d=I18N[l];
 console.log(l,"faltan:",f.filter(k=>!(k in d)),"sobran:",Object.keys(d).filter(k=>!(k in I18N.fr)))}'
 ```
 
+**Despliegue.** Vercel publica en producción cada cambio que llega a `main` (proyecto `moisissure`, https://moisissure.vercel.app). `.vercelignore` funciona como lista de permitidos: solo se publican `index.html`, `css/`, `js/` e `img/`. Si el prototipo necesita una carpeta o un archivo nuevo en la raíz, hay que añadirlo ahí con `!`, o el sitio publicado no lo tendrá.
+
 El estado vive en `localStorage` (clave `moisissure-prototipo-v1`). Después de cambiar los datos de demostración o la forma del estado, pulsa **Reiniciar** en la barra amarilla, o borra esa clave. Si no, el navegador sigue usando el estado anterior.
 
 ## Arquitectura
