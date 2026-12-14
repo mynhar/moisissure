@@ -1,0 +1,84 @@
+Moisissure.com
+Moisissure es una plataforma pensada para Quebec.
+Servicio para clientes y compañías de prueba de aire.
+Coordina el caso de punta a punta y gana en la prueba y en todo lo que viene después del resultado.
+Coordinamos, interpretamos y garantizamos el plazo.
+Proceso: ciclo de vida de un caso: un cliente pide una prueba de aire y termina con un informe firmado y un plan de acción.
+
+Objetivo: 48 h entre la visita y el informe firmado. Si se vence, el suplemento de urgencia se reembolsa solo.
+Informe y voz: Informe firmado y explicación hablada en lenguaje claro, en 48 h.
+Plan de acción:  Qué hacer uno mismo, qué requiere profesional y cuánto cuesta.
+Cobro: el cliente paga a Moisissure.com y el proveedor recibe su neto por Stripe Connect tras la entrega del informe (plazo a definir).
+
+Agentes IA:
+La IA explica; un profesional firma.
+Todo pasa por el núcleo de eventos. Un agente nunca llama a otro: reacciona a un evento y publica el suyo.
+Motor: Claude con uso de herramientas. Cada herramienta es una función nuestra que lee la base de datos o publica un evento.
+
+Triage:
+Triado = triaged = Clasificación.
+
+No capturamos diagnósticos médicos. Si el cliente menciona síntomas, la IA lo orienta a su médico y no los guarda.
+
+
+Tecnologías:
+Frontend: Angular 22.2
+Backend: Supabase: Postgres con RLS, Auth, Realtime y Storage, usado con @supabase/supabase-js 2.104.
+
+Idiomas: francés por defecto, inglés y español.
+
+Despliegue: Vercel, que publica producción desde main.
+
+
+
+Skills:
+angular-developer, del repositorio angular/skills.
+13 de Emil Kowalski, del repositorio emilkowalski/skill: emil-design-eng, animate, choreograph, improve-animations, remove-animations, find-animation-opportunities, animation-performance, animation-vocabulary, apple-design, mobile-native, break-ui, review-animations y prototype.
+Las dos últimas, review-animations y prototype, tienen disable-model-invocation: true. Claude no las carga por su cuenta; solo se activan si escribes /review-animations o /prototype.
+design-taste-frontend v2.5.0, del repositorio Leonxlnx/taste-skill.
+
+
+Plugins:
+frontend-design v1.1.1
+
+
+Code Claude: asistente IA a claude-sonnet-5-5.
+
+/**************************************************************
+moisissure = moho: Revisar y analizar el contenido de la carpeta. Crear un diagrama que muestre el flujo del proceso que se describe.
+
+moisissure = moho: Revisar y analizar el contenido de la carpeta. Crear prototipo para aplicacion web moisissure.
+
+
+
+
+/**************************************************************
+/**************************************************************
+
+Ningún evento lleva a «cerrado». El catálogo v1 tiene 23 eventos, pero ninguno pasa de planned a closed. Falta algo como case.closed, y la regla de cuándo se publica.
+Respuesta: Resolver.
+
+El reloj de 42 h no tiene evento. Se habla de temporizadores a las 36, 42 y 48 h, pero solo existen sla.at_risk (36 h) y sla.breached (48 h).
+Respuesta: Resolver.
+
+
+¿Quién confirma la cita? El catálogo dice que booking.confirmed lo publica el portal del proveedor; el workflow dice que «la plataforma confirma la cita». En el diagrama confirma el proveedor y la plataforma avisa.
+Respuesta: Los dos pueden hacerlo.
+
+
+La cancelación no tiene pantalla. El estado cancelled existe desde Pagado o Reservado, pero el mapa de rutas no tiene ninguna acción que publique booking.cancelled.
+Respuesta: Resolver.
+
+
+Plazo de pago al proveedor. El neto se paga por Stripe Connect tras la entrega, con plazo «a definir».
+Respuesta: se esta investigando. Queda pendiente.
+
+
+Español. La nota del 14 dic. agrega el español; los PDF hablan de informe en FR y EN. Hay que decidir si el informe firmado y la voz también salen en español.
+Respuesta: Si tambien sale en español. El rototipo y la aplicacion debe estar en tres idiomas. Frances(principal), Ingles, Español.
+
+
+Versión de Angular. La nota fija Angular 22.2; el PDF y la guía todavía dicen «Angular 18 o Next.js». Conviene actualizar los documentos.
+Respuesta: Angular 22.2.
+
+

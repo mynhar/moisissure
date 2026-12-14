@@ -1,0 +1,56 @@
+/**************************************************************************************************************************
+1. Skills de Angular (calidad del código)
+npx skills add angular/skills -s angular-developer
+npx skills add analogjs/angular-skills/skills/angular-forms (es para Angular v21+)-(Si el proyecto sube a v21+, se puede reconsiderar).
+
+
+2. Skills de diseño (para la landing y el pulido)
+Emil Kowalski (emil-design-eng): animaciones y detalles de interfaz, sobre todo para la landing.
+frontend-design de Anthropic: ayuda a que la landing no se vea genérica.
+/--------------------------------------------------------------------------------------------------------------------------
+
+
+EmilKowalski-Taste:
+/--------------------------------------------------------------------------------------------------------------------------
+Instalar solo en el proyecto:
+skill, Emil Kowalski: instalar solo en este proyecto, 'npx skills add emilkowalski/skill'.
+skill, Taste: instalar solo en este proyecto, 'npx skills add https://github.com/Leonxlnx/taste-skill --skill design-taste-frontend'.
+
+
+Skills:
+angular-developer.
+13 de Emil Kowalski, del repositorio emilkowalski/skill: emil-design-eng, animate, choreograph, improve-animations, remove-animations, find-animation-opportunities, animation-performance, animation-vocabulary, apple-design, mobile-native, break-ui, review-animations y prototype.
+
+Las dos últimas, review-animations y prototype, tienen disable-model-invocation: true. Claude no las carga por su cuenta; solo se activan si escribes /review-animations o /prototype.
+design-taste-frontend v2.5.0, del repositorio Leonxlnx/taste-skill.
+
+
+Plugins.
+frontend-design v1.1.1 
+
+/**************************************************************************************************************************
+3. Una skill propia para Quebec (la más importante)
+
+No encontré una skill pública para esto, así que la crearía con skill-creator. Lo que debería recordarle a Claude en cada tarea:
+
+Francés primero. La Carta de la lengua francesa (Ley 96) exige que el francés sea predominante en sitios comerciales dirigidos al público quebequense. Conviene usar i18n de Angular o Transloco con francés (fr-CA) como idioma base e inglés como secundario. Escribe los textos en francés de Quebec, no traducidos del español o del inglés.
+Privacidad (Ley 25). Tu app guardará datos personales, direcciones y planos de viviendas. La ley exige consentimiento claro, política de privacidad y manejo cuidadoso de los datos. Esto afecta el login, los formularios y el almacenamiento.
+Impuestos y moneda. Dólares canadienses (CAD), con TPS (GST federal) y TVQ (QST provincial) en las estimaciones. El formato fr-CA usa coma decimal y espacio como separador de miles (“1 234,56 $”).
+Constructores con licencia RBQ. En Quebec los contratistas de construcción necesitan licencia de la Régie du bâtiment. Para un marketplace tiene sentido que el perfil del constructor tenga un campo de número RBQ verificable, y que Claude lo tenga presente al diseñar ese flujo.
+Unidades y términos locales. Aquí conviven el sistema métrico y los pies cuadrados (muy usados en construcción residencial), así que la estimación 3D probablemente deba mostrar ambos.
+Accesibilidad. Aunque la normativa estricta aplica sobre todo a sitios gubernamentales, WCAG 2.1 AA es una buena meta y lo trae bien resuelto Angular Material.
+
+
+
+
+/**************************************************************************************************************************
+Angular Material para la aplicación y el login, y estilos propios para la landing, las paginas publicas.
+Landing page; CSS propio con el grid de CSS. Aquí aplica muy bien la skill de Emil Kowalski, porque las animaciones y el pulido visual importan para convertir visitas en clientes.
+Login / registro; Formularios accesibles, validaciones, estados de error. Aqui aplicar Angular Material.
+App (cliente, estimador, constructor y administrador); Tablas de proyectos, diálogos, formularios largos, selectores de fecha, pestañas, notificaciones. Aqui aplicar Angular Material.
+Estimación 3D; Visor y herramientas 3D. Three.js (o Babylon.js), que no depende de ninguna librería de UI. Los controles alrededor del visor sí pueden ser Material.
+
+Piensa en móvil primero. Muchos clientes entrarán desde el teléfono, así que revisa que el visor 3D funcione bien ahí.
+
+
+
