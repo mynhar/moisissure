@@ -70,6 +70,22 @@ La cancelación no tiene pantalla. El estado cancelled existe desde Pagado o Res
 Respuesta: Resolver.
 
 
+
+
+
+/**************************************************************
+proyecto en gitHub: https://github.com/mynhar/moisissure
+Vercel: gitHub conectado a Vercel. https://vercel.com/harold-mynhar-s-projects
+Dominio: https://moisissure.com/
+                 moisissure.com
+Esta en GoDaddy
+
+Debe conectar el dominio de GoDaddy con el proyecto en Vercel.
+
+
+
+
+/**************************************************************
 Plazo de pago al proveedor. El neto se paga por Stripe Connect tras la entrega, con plazo «a definir».
 Respuesta: se esta investigando. Queda pendiente.
 
