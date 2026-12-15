@@ -80,7 +80,11 @@ Dominio: https://moisissure.com/
                  moisissure.com
 Esta en GoDaddy
 
-Debe conectar el dominio de GoDaddy con el proyecto en Vercel.
+Hecho (14 dic. 2026): el dominio de GoDaddy está conectado con el proyecto «moisissure» en Vercel.
+- https://moisissure.com sirve el prototipo, con HTTPS. Cada cambio en main se publica ahí.
+- www.moisissure.com, moisissures.com y www.moisissures.com redirigen a moisissure.com.
+- El DNS de los dos dominios se gestiona en GoDaddy: A @ → 216.198.79.1 y 64.29.17.1; CNAME www → cname.vercel-dns.com.
+- Los dos dominios salieron de CashParking.
 
 
 
